@@ -74,6 +74,12 @@ Tiene dos motores:
 - **Claude Code instalado.** Usa tu cuenta de Claude, sin clave de API. Puedes elegir el modelo (Fable, Opus, Sonnet, Haiku) y cuánto piensa (de bajo a máximo). Corre aparte, sin tus hooks ni tus otros servidores MCP: solo puede usar las herramientas de Pinocchio.
 - **Cualquier API compatible con OpenAI**: DeepSeek, OpenAI, OpenRouter, o modelos locales con Ollama o LM Studio. Se agregan en **Configuración ▸ Conector para IA ▸ Proveedores para el chat** (el botón **Probar** revisa que la dirección, la clave y el modelo funcionen). La clave queda en tu carpeta de datos, legible solo por ti.
 
+Arriba del chat está el **plan del proyecto**: un objetivo y una lista de pasos con casillas. Lo puedes escribir tú, o lo arma la IA al empezar un trabajo largo y va marcando lo que termina. Se puede editar, ordenar y borrar, y la IA lo recibe con cada mensaje, así no lo pierde aunque la conversación se resuma.
+
+Cuando la IA necesita decisiones (medidas, materiales, cuál opción prefieres) te manda una **encuesta**: el chat se abre con todas sus preguntas, con opciones o con espacio para escribir, y **«Enviar respuestas» queda apagado hasta contestarlas todas**. Las preguntas y tus respuestas quedan escritas en el chat.
+
+**Cada proyecto tiene su propio chat y su propio plan**, guardados dentro del archivo `.pinocchio`. Un proyecto nuevo empieza sin chat; al abrir uno vuelve su conversación. Si la IA no la recuerda (un servicio por API, o cambiaste de motor), con tu próximo mensaje le llega un resumen de lo conversado para que siga desde ahí.
+
 Lo que trae el chat:
 
 - Muestra cada herramienta que usa la IA, sus resultados y las imágenes que mira.
@@ -97,7 +103,7 @@ Lo que trae el chat:
 ## Lo que recibe la IA al conectarse
 
 - **Instrucciones iniciales:** medidas en milímetros, ángulos en grados, Z hacia arriba, todo se deshace, empezar con `status`.
-- **70 herramientas**, cada una con una descripción, sus unidades, un ejemplo y un esquema estricto. Ver [Herramientas del conector](Herramientas-del-conector).
+- **73 herramientas**, cada una con una descripción, sus unidades, un ejemplo y un esquema estricto. Ver [Herramientas del conector](Herramientas-del-conector).
 - **La guía** como recurso (`pinocchio://guide` y un tema por página: `overview`, `conventions`, `cad`, `assembly`, `sketch`, `features`, `mesh`, `print`, `calibration`, `projects`). También la puede leer con la herramienta `help`.
 - **Dos pedidos listos** (prompts): `get_started` (mira lo que hay abierto y explica qué se puede hacer) y `tune_printer` (guía la calibración de una impresora paso a paso).
 

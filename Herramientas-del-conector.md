@@ -1,6 +1,6 @@
 # Herramientas del conector
 
-Las 70 herramientas que ve la IA, agrupadas por área. Las marcadas con 👁 solo miran (no cambian nada). Las marcadas con 🔒 tocan una impresora real y siempre piden tu aprobación.
+Las 73 herramientas que ve la IA, agrupadas por área. Las marcadas con 👁 solo miran (no cambian nada). Las marcadas con 🔒 tocan una impresora real y siempre piden tu aprobación.
 
 La descripción completa de cada una (en inglés, como la lee la IA, con sus campos y un ejemplo) sale con `Pinocchio --mcp --guide`, o pidiéndole a la IA la herramienta `help`.
 
@@ -12,6 +12,11 @@ La descripción completa de cada una (en inglés, como la lee la IA, con sus cam
 - `help` 👁 — lee la guía por tema: `overview`, `conventions`, `cad`, `assembly`, `sketch`, `features`, `mesh`, `print`, `calibration`, `projects`.
 - `selection` 👁 — en vivo: lo que seleccionaste con el mouse (caras, aristas, sketches, planos), con los números que usan las demás herramientas.
 - `undo` / `redo` — deshacer y rehacer los últimos 20 cambios. En vivo solo deshace lo de la IA.
+
+## Plan y preguntas (con la app abierta)
+
+- `plan` — lee o cambia el plan del proyecto: el objetivo y los pasos que ves arriba del chat. La IA pone el objetivo, agrega pasos y los marca hechos.
+- `ask_user` — te hace preguntas en forma de encuesta en el chat (hasta 10, con opciones o para escribir). No se puede enviar hasta responder todas, y la IA recibe las respuestas.
 
 ## Proyectos y pestañas
 
@@ -54,6 +59,7 @@ En vivo, abrir, crear y guardar proyectos está apagado: eso lo haces tú.
 - `cad_edit_feature` — cambiar, renombrar o suprimir una operación.
 - `cad_delete_feature` — borrar una operación (y las que dependen de ella, si se pide).
 - `cad_parameters` — parámetros con nombre y fórmulas que manejan las medidas.
+- `cad_part` — nombre, color y transparencia de una pieza (por ejemplo, una tapa de acrílico transparente), u ocultarla.
 - `cad_export` — exportar las piezas a STEP, STL, 3MF, OBJ, PLY o GLB.
 
 ## Versiones del diseño
@@ -65,7 +71,7 @@ En vivo, abrir, crear y guardar proyectos está apagado: eso lo haces tú.
 
 - `asm_insert` — poner piezas (o un ensamble entero como subensamble), con copias, posición, giro y fija o libre.
 - `asm_mate` — unir dos piezas eligiendo una cara de cada una: fija, bisagra, deslizante, cilíndrica, plana, rótula, paralela, pasador en ranura.
-- `asm_instance` — mover, girar, fijar, renombrar o quitar una pieza del ensamble.
+- `asm_instance` — mover, girar, fijar, renombrar o quitar una pieza del ensamble, y darle su color y transparencia en ese ensamble.
 - `asm_mate_edit` — cambiar una unión, darle un ángulo o distancia, o quitarla.
 - `asm_relation` — acoplar uniones: engranes, piñón y cremallera, tornillo; o encontrar solos los engranes que engranan.
 - `asm_check` 👁 — uniones cumplidas, grados de libertad, choques, holguras y lista de materiales.

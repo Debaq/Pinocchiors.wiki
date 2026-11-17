@@ -8,6 +8,17 @@ Por el [conector](Conector-para-IA), una IA puede crear y cambiar casi todo lo q
 
 ---
 
+## Planificar y preguntar
+
+Con la app abierta, la IA trabaja contigo en el panel de chat:
+
+- **Plan del proyecto**: para un trabajo largo escribe el objetivo y los pasos, y los va marcando a medida que avanza. Tú lo ves y lo puedes editar; queda guardado en el proyecto.
+- **Encuestas**: cuando le falta un dato o una decisión, te manda todas las preguntas juntas y espera a que respondas cada una antes de seguir.
+
+> «Quiero una caja para un Arduino Uno con tapa de acrílico. Arma el plan y pregúntame lo que necesites.»
+
+---
+
 ## Diseñar piezas (CAD)
 
 La IA arma piezas paramétricas igual que tú: sketch, operación, revisar, seguir.
@@ -19,6 +30,7 @@ La IA arma piezas paramétricas igual que tú: sketch, operación, revisar, segu
 - **Parámetros y fórmulas**: `ancho = 40`, `pared = ancho / 10`, y ligar cualquier medida a ellos para que la pieza cambie de una vez.
 - **Versiones**: guarda una versión antes de probar una idea, compara cuánto volumen ganó o perdió, y vuelve atrás si no sirvió. Tú las ves en la sección Versiones.
 - **Diseñar sobre un escaneo o un STL**: una placa que copia la forma de un hueso, un texto grabado sobre la superficie, un soporte que se apoya en el modelo. Las booleanas conservan todo el detalle del escaneo.
+- **Color y transparencia** de cada pieza: por ejemplo, una tapa de acrílico transparente o humo. Se ve a través en el visor y sale como vidrio en el render.
 - **Exportar**: STEP (para otros programas CAD y mecanizado), STL, 3MF, OBJ, PLY y GLB.
 
 > «Haz un soporte en L de 60 × 40 mm, 5 mm de espesor, con dos agujeros M5 avellanados y redondeo de 3 mm en el doblez. Deja el ancho como parámetro.»
@@ -33,10 +45,13 @@ La IA arma piezas paramétricas igual que tú: sketch, operación, revisar, segu
 
 - **Insertar piezas** desde las pestañas de diseño, con copias, fijas o libres, y subensambles enteros.
 - **Uniones**: fija, bisagra, deslizante, cilíndrica, plana, rótula, paralela y pasador en ranura. Moverlas a un ángulo o distancia.
+- **Color y transparencia por pieza en el ensamble**, por ejemplo para ver el interior a través de una tapa de acrílico.
 - **Acoplar movimientos**: engranes con su relación, piñón y cremallera, tornillo. Puede encontrar sola los engranes que engranan.
 - **Revisar el ensamble**: uniones que no se cumplen, grados de libertad que quedan, choques entre piezas, holguras más chicas de lo pedido y **lista de materiales**.
 
 > «Arma un ensamble con la base fija, mete el eje en el agujero con una unión cilíndrica y revisa que no choque nada con 0,2 mm de holgura.»
+
+> «Deja la tapa de acrílico azul transparente para ver adentro.»
 
 ---
 
